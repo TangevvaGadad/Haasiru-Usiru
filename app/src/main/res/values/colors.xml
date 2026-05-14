@@ -1,0 +1,17 @@
+<resources>
+    <color name="forest_deep">#071A0E</color>
+    <color name="forest_dark">#0D2B1A</color>
+    <color name="forest">#1A4731</color>
+    <color name="forest_mid">#2E7D52</color>
+    <color name="forest_light">#4CAF7D</color>
+    <color name="leaf">#81C784</color>
+    <color name="gold">#F9A825</color>
+    <color name="cream">#F1EAD8</color>
+    <color name="surface_soft">#E8F5E9</color>
+    <!-- legacy names kept for manifest/resource refs -->
+    <color name="green_primary">#2E7D52</color>
+    <color name="green_dark">#0D2B1A</color>
+    <color name="leaf_soft">#E8F5E9</color>
+    <color name="warning">#F9A825</color>
+    <color name="empty_pit">#C23B22</color>
+</resources>
